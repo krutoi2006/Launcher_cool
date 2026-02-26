@@ -1,0 +1,193 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Krutoi2006\\Desktop\\NebulaGateLauncher\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{71E3EC2C-2C16-4B05-A9B8-635C9B380DD8}|NebulaGateLauncher\\NebulaGateLauncher.csproj|c:\\users\\krutoi2006\\desktop\\nebulagatelauncher\\nebulagatelauncher\\services\\updateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71E3EC2C-2C16-4B05-A9B8-635C9B380DD8}|NebulaGateLauncher\\NebulaGateLauncher.csproj|solutionrelative:nebulagatelauncher\\services\\updateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71E3EC2C-2C16-4B05-A9B8-635C9B380DD8}|NebulaGateLauncher\\NebulaGateLauncher.csproj|C:\\Users\\Krutoi2006\\Desktop\\NebulaGateLauncher\\nebulagatelauncher\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71E3EC2C-2C16-4B05-A9B8-635C9B380DD8}|NebulaGateLauncher\\NebulaGateLauncher.csproj|solutionrelative:nebulagatelauncher\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71E3EC2C-2C16-4B05-A9B8-635C9B380DD8}|NebulaGateLauncher\\NebulaGateLauncher.csproj|C:\\Users\\Krutoi2006\\Desktop\\NebulaGateLauncher\\nebulagatelauncher\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71E3EC2C-2C16-4B05-A9B8-635C9B380DD8}|NebulaGateLauncher\\NebulaGateLauncher.csproj|solutionrelative:nebulagatelauncher\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71E3EC2C-2C16-4B05-A9B8-635C9B380DD8}|NebulaGateLauncher\\NebulaGateLauncher.csproj|C:\\Users\\Krutoi2006\\Desktop\\NebulaGateLauncher\\nebulagatelauncher\\views\\adminwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{71E3EC2C-2C16-4B05-A9B8-635C9B380DD8}|NebulaGateLauncher\\NebulaGateLauncher.csproj|solutionrelative:nebulagatelauncher\\views\\adminwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71E3EC2C-2C16-4B05-A9B8-635C9B380DD8}|NebulaGateLauncher\\NebulaGateLauncher.csproj|C:\\Users\\Krutoi2006\\Desktop\\NebulaGateLauncher\\nebulagatelauncher\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{71E3EC2C-2C16-4B05-A9B8-635C9B380DD8}|NebulaGateLauncher\\NebulaGateLauncher.csproj|solutionrelative:nebulagatelauncher\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71E3EC2C-2C16-4B05-A9B8-635C9B380DD8}|NebulaGateLauncher\\NebulaGateLauncher.csproj|C:\\Users\\Krutoi2006\\Desktop\\NebulaGateLauncher\\nebulagatelauncher\\views\\userwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{71E3EC2C-2C16-4B05-A9B8-635C9B380DD8}|NebulaGateLauncher\\NebulaGateLauncher.csproj|solutionrelative:nebulagatelauncher\\views\\userwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71E3EC2C-2C16-4B05-A9B8-635C9B380DD8}|NebulaGateLauncher\\NebulaGateLauncher.csproj|C:\\Users\\Krutoi2006\\Desktop\\NebulaGateLauncher\\nebulagatelauncher\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71E3EC2C-2C16-4B05-A9B8-635C9B380DD8}|NebulaGateLauncher\\NebulaGateLauncher.csproj|solutionrelative:nebulagatelauncher\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71E3EC2C-2C16-4B05-A9B8-635C9B380DD8}|NebulaGateLauncher\\NebulaGateLauncher.csproj|C:\\Users\\Krutoi2006\\Desktop\\NebulaGateLauncher\\nebulagatelauncher\\server\\version.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{71E3EC2C-2C16-4B05-A9B8-635C9B380DD8}|NebulaGateLauncher\\NebulaGateLauncher.csproj|solutionrelative:nebulagatelauncher\\server\\version.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71E3EC2C-2C16-4B05-A9B8-635C9B380DD8}|NebulaGateLauncher\\NebulaGateLauncher.csproj|C:\\Users\\Krutoi2006\\Desktop\\NebulaGateLauncher\\nebulagatelauncher\\data\\news.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{71E3EC2C-2C16-4B05-A9B8-635C9B380DD8}|NebulaGateLauncher\\NebulaGateLauncher.csproj|solutionrelative:nebulagatelauncher\\data\\news.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71E3EC2C-2C16-4B05-A9B8-635C9B380DD8}|NebulaGateLauncher\\NebulaGateLauncher.csproj|C:\\Users\\Krutoi2006\\Desktop\\NebulaGateLauncher\\nebulagatelauncher\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{71E3EC2C-2C16-4B05-A9B8-635C9B380DD8}|NebulaGateLauncher\\NebulaGateLauncher.csproj|solutionrelative:nebulagatelauncher\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71E3EC2C-2C16-4B05-A9B8-635C9B380DD8}|NebulaGateLauncher\\NebulaGateLauncher.csproj|C:\\Users\\Krutoi2006\\Desktop\\NebulaGateLauncher\\nebulagatelauncher\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{71E3EC2C-2C16-4B05-A9B8-635C9B380DD8}|NebulaGateLauncher\\NebulaGateLauncher.csproj|solutionrelative:nebulagatelauncher\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Krutoi2006\\Desktop\\NebulaGateLauncher\\NebulaGateLauncher\\Models\\User.cs",
+              "RelativeDocumentMoniker": "NebulaGateLauncher\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Krutoi2006\\Desktop\\NebulaGateLauncher\\NebulaGateLauncher\\Models\\User.cs",
+              "RelativeToolTip": "NebulaGateLauncher\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T19:29:32.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UpdateService.cs",
+              "DocumentMoniker": "C:\\Users\\Krutoi2006\\Desktop\\NebulaGateLauncher\\NebulaGateLauncher\\Services\\UpdateService.cs",
+              "RelativeDocumentMoniker": "NebulaGateLauncher\\Services\\UpdateService.cs",
+              "ToolTip": "C:\\Users\\Krutoi2006\\Desktop\\NebulaGateLauncher\\NebulaGateLauncher\\Services\\UpdateService.cs",
+              "RelativeToolTip": "NebulaGateLauncher\\Services\\UpdateService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T19:29:04.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Krutoi2006\\Desktop\\NebulaGateLauncher\\NebulaGateLauncher\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "NebulaGateLauncher\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\Krutoi2006\\Desktop\\NebulaGateLauncher\\NebulaGateLauncher\\Services\\AuthService.cs",
+              "RelativeToolTip": "NebulaGateLauncher\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T18:03:47.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\Krutoi2006\\Desktop\\NebulaGateLauncher\\NebulaGateLauncher\\App.config",
+              "RelativeDocumentMoniker": "NebulaGateLauncher\\App.config",
+              "ToolTip": "C:\\Users\\Krutoi2006\\Desktop\\NebulaGateLauncher\\NebulaGateLauncher\\App.config",
+              "RelativeToolTip": "NebulaGateLauncher\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-02-19T16:23:45.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Krutoi2006\\Desktop\\NebulaGateLauncher\\NebulaGateLauncher\\App.xaml",
+              "RelativeDocumentMoniker": "NebulaGateLauncher\\App.xaml",
+              "ToolTip": "C:\\Users\\Krutoi2006\\Desktop\\NebulaGateLauncher\\NebulaGateLauncher\\App.xaml",
+              "RelativeToolTip": "NebulaGateLauncher\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-19T16:23:41.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Krutoi2006\\Desktop\\NebulaGateLauncher\\NebulaGateLauncher\\Views\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "NebulaGateLauncher\\Views\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Krutoi2006\\Desktop\\NebulaGateLauncher\\NebulaGateLauncher\\Views\\MainWindow.xaml.cs",
+              "RelativeToolTip": "NebulaGateLauncher\\Views\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T16:18:20.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "news.txt",
+              "DocumentMoniker": "C:\\Users\\Krutoi2006\\Desktop\\NebulaGateLauncher\\NebulaGateLauncher\\Data\\news.txt",
+              "RelativeDocumentMoniker": "NebulaGateLauncher\\Data\\news.txt",
+              "ToolTip": "C:\\Users\\Krutoi2006\\Desktop\\NebulaGateLauncher\\NebulaGateLauncher\\Data\\news.txt",
+              "RelativeToolTip": "NebulaGateLauncher\\Data\\news.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-02-19T16:11:23.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "version.txt",
+              "DocumentMoniker": "C:\\Users\\Krutoi2006\\Desktop\\NebulaGateLauncher\\NebulaGateLauncher\\Server\\version.txt",
+              "RelativeDocumentMoniker": "NebulaGateLauncher\\Server\\version.txt",
+              "ToolTip": "C:\\Users\\Krutoi2006\\Desktop\\NebulaGateLauncher\\NebulaGateLauncher\\Server\\version.txt",
+              "RelativeToolTip": "NebulaGateLauncher\\Server\\version.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-02-19T15:55:34.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Krutoi2006\\Desktop\\NebulaGateLauncher\\NebulaGateLauncher\\Views\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "NebulaGateLauncher\\Views\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Krutoi2006\\Desktop\\NebulaGateLauncher\\NebulaGateLauncher\\Views\\MainWindow.xaml",
+              "RelativeToolTip": "NebulaGateLauncher\\Views\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-19T15:39:06.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Krutoi2006\\Desktop\\NebulaGateLauncher\\NebulaGateLauncher\\Views\\AdminWindow.xaml",
+              "RelativeDocumentMoniker": "NebulaGateLauncher\\Views\\AdminWindow.xaml",
+              "ToolTip": "C:\\Users\\Krutoi2006\\Desktop\\NebulaGateLauncher\\NebulaGateLauncher\\Views\\AdminWindow.xaml",
+              "RelativeToolTip": "NebulaGateLauncher\\Views\\AdminWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-19T15:23:14.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Krutoi2006\\Desktop\\NebulaGateLauncher\\NebulaGateLauncher\\Views\\UserWindow.xaml",
+              "RelativeDocumentMoniker": "NebulaGateLauncher\\Views\\UserWindow.xaml",
+              "ToolTip": "C:\\Users\\Krutoi2006\\Desktop\\NebulaGateLauncher\\NebulaGateLauncher\\Views\\UserWindow.xaml",
+              "RelativeToolTip": "NebulaGateLauncher\\Views\\UserWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-19T15:22:55.864Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
